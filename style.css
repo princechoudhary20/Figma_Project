@@ -1,0 +1,389 @@
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-bg: #141738; /* Main dark blue */
+    --light-bg: #F5F7FA;  /* Off-white sections */
+    --dark-section-bg: #0B0E27; /* Darker blue for PathToSuccess and Vivek section */
+    --white: #FFFFFF;
+    --yellow: #F7CB15;    /* Accent yellow */
+    --green: #81C784;     /* Accent green */
+    --button-primary: #303F9F; /* Strong blue button */
+    --text-color: #333333; /* Dark text for light background */
+    --text-white: #FFFFFF;
+    --text-dim: #AAB0C3;  /* Dimmer text for dark bg */
+    --font-stack: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-stack);
+    background-color: var(--primary-bg);
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+/* --- Utility Classes & Buttons --- */
+a { text-decoration: none; color: inherit; transition: color 0.3s;}
+a:hover { color: var(--green); }
+
+.btn-primary {
+    background-color: var(--button-primary);
+    color: var(--text-white);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+.btn-primary:hover {
+    background-color: #283593;
+}
+
+h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; }
+
+/* --- 1. Header & Navigation --- */
+header {
+    background-color: var(--white);
+    color: var(--text-color);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #303F9F;
+}
+
+nav a {
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.header-buttons .btn-login {
+    margin-right: 15px;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+/* --- 2. Hero Section --- */
+.hero-section {
+    padding: 80px 5%;
+    display: flex;
+    gap: 40px;
+    background: linear-gradient(to right, var(--primary-bg), #1e2250);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.highlight-yellow { color: var(--yellow); }
+.highlight-green { color: var(--green); }
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.feature-tag {
+    background-color: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 12px;
+}
+
+.hero-side-cards {
+    flex: 0 0 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.side-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.side-card h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.fresh-topics-card img {
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+.company-logos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.side-card p {
+    font-size: 10px;
+    color: #888;
+}
+
+/* --- 3. Company Based Tests Section --- */
+.company-tests-section {
+    padding: 60px 5%;
+    background-color: var(--primary-bg);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.view-all {
+    color: var(--yellow);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.tests-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.test-card {
+    background-color: var(--white);
+    color: var(--text-color);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.test-card:hover { transform: translateY(-5px); }
+
+.card-logo {
+    margin-bottom: 15px;
+    height: 30px;
+}
+
+.test-type {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.test-meta {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.btn-start {
+    background-color: var(--button-primary);
+    color: var(--white);
+    border: none;
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* --- 4. Path To Success Section --- */
+.success-path-section {
+    padding: 80px 5%;
+    background-color: var(--light-bg);
+    color: var(--text-color);
+    text-align: center;
+}
+
+.success-path-section h2 { margin-bottom: 60px; color: var(--text-color);}
+
+.success-cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.path-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: 16px;
+    width: 45%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.path-card > h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.inner-dark-card {
+    background-color: var(--dark-section-bg);
+    color: var(--text-white);
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.badge {
+    background-color: var(--yellow);
+    color: var(--text-color);
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.inner-dark-card h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.inner-dark-card img { margin-bottom: -10px;} /* offset for style */
+
+.path-card h5 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.feature-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.feature-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.feature-list li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+}
+
+.path-card .btn-primary { width: 100%;}
+
+/* --- 5. Call To Action (Vivek) --- */
+.vivek-cta-section {
+    background-color: var(--dark-section-bg);
+    color: var(--text-white);
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.cta-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.tags {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.vivek-cta-section .tag {
+    background-color: var(--white);
+    color: var(--text-color);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-join-now {
+    background-color: var(--yellow);
+    color: var(--text-color);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* --- 6. Footer --- */
+footer {
+    padding: 60px 5%;
+    background-color: var(--primary-bg);
+    color: var(--text-dim);
+    font-size: 13px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1.5fr 1.2fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col h4 {
+    color: var(--white);
+    font-size: 14px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.footer-col h4:first-child {margin-top: 0;}
+
+.footer-col a, .footer-col p {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 30px;
+    text-align: center;
+    color: #666;
+}
